@@ -635,7 +635,7 @@ The dependency versions/ranges are maintained in `requirements.txt`.
 ### Option A — Clone with Git
 
 ```bash
-git clone https://github.com/JAY0001-gla/modelforge-studio.git
+git clone https://github.com/jay-sharma001/modelforge-studio.git
 cd modelforge-studio
 ```
 
@@ -904,4 +904,4 @@ If you use, modify or extend this project, follow the MIT License and the licenc
 
 ## Project creator
 
-Created by [Jay Sharma](https://github.com/JAY0001-gla).
+Created by [Jay Sharma](https://github.com/jay-sharma001).
